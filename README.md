@@ -80,13 +80,6 @@
 -->
 
 ###
-<h2 align="left">Projects</h2>
-
-###
-- [Art Landing Page](https://github.com/VictorLemosbar/landing-page-arte.git)
-- [Sales Analysis](https://github.com/VictorLemosbar/salesAnalysis)
-
-###
 <h2 align="left">Contacts</h2>
 
 ###
